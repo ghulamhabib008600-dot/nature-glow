@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Aloe Vera Gel"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF3E4"/><stop offset="1" stop-color="#CFE3C3"/></linearGradient><radialGradient id="glow" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+  <rect width="800" height="800" fill="url(#bg)"/><circle cx="400" cy="380" r="300" fill="url(#glow)"/>
+  <g transform="translate(560 700) rotate(-30) scale(1.1)" opacity="0.45"><path d="M0 0 C 30 -70 100 -80 130 -40 C 100 20 30 30 0 0 Z" fill="#6E9A58"/><path d="M0 0 C 40 -20 80 -30 118 -38" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/></g><g transform="translate(250 720) rotate(-150) scale(0.9)" opacity="0.35"><path d="M0 0 C 30 -70 100 -80 130 -40 C 100 20 30 30 0 0 Z" fill="#6E9A58"/><path d="M0 0 C 40 -20 80 -30 118 -38" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/></g>
+  <ellipse cx="400" cy="700" rx="170" ry="20" fill="#292D29" opacity=".12"/>
+  
+    <rect x="338" y="650" width="124" height="48" rx="10" fill="#5C8548"/>
+    <path d="M296 226 L504 226 L470 650 L330 650 Z" fill="#8FB57A"/>
+    <rect x="296" y="194" width="208" height="38" rx="5" fill="#5C8548"/>
+    <g stroke="#fff" stroke-opacity=".35" stroke-width="2"><line x1="316" y1="198" x2="316" y2="228"/><line x1="336" y1="198" x2="336" y2="228"/><line x1="356" y1="198" x2="356" y2="228"/><line x1="376" y1="198" x2="376" y2="228"/><line x1="396" y1="198" x2="396" y2="228"/><line x1="416" y1="198" x2="416" y2="228"/><line x1="436" y1="198" x2="436" y2="228"/><line x1="456" y1="198" x2="456" y2="228"/><line x1="476" y1="198" x2="476" y2="228"/></g>
+    
+  <rect x="322" y="340" width="156" height="160" rx="16" fill="#FAF7EF" stroke="#C5A46D" stroke-width="2"/>
+  <path d="M400 364 c-8 -10 -6 -20 6 -24 c4 12 0 22 -6 24z" fill="#8A9A7B"/>
+  <text x="400" y="392" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="3" fill="#6F7F61">NATURE GLOW</text>
+  <text x="400" y="424" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#292D29">Aloe Vera</text>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#292D29">Gel</text>
+  <text x="400" y="770" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2" fill="#292D29" opacity=".45">ILLUSTRATION - REPLACE WITH PRODUCT PHOTO</text>
+  </svg>
