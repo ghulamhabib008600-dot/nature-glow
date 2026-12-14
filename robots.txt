@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://natureglow-qaidabad1.ghulamhabib008600.workers.dev/sitemap.xml
