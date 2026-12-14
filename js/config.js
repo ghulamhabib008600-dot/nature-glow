@@ -9,7 +9,7 @@
 
   // Replace with your real domain after deployment (used for SEO canonical
   // links, sitemap.xml and Open Graph tags).
-  siteUrl: 'https://natureglow-qaidabad1.ghulamhabib008600.workers.dev',
+  siteUrl: 'https://ghulamhabib008600-dot.github.io/nature-glow',
 
   currency: 'PKR',
 
