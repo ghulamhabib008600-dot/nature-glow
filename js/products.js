@@ -250,6 +250,41 @@
       tags: ['cream', 'whitening', 'night cream', 'brightening'],
       images: ['images/products/smooth-step-cream-1.jpg'],
       imageAlt: 'Smooth Step Cream jar'
+    },
+    {
+      id: 'mru-herbal-shampoo',
+      slug: 'mru-herbal-shampoo',
+      name: 'MRU Herbal Shampoo',
+      category: 'Hair Care',
+      price: 1250,
+      freeDelivery: true,
+      shortDesc: 'Herbal shampoo (half kg pack) that gently cleanses hair and scalp. Free delivery all over Pakistan.',
+      description:
+        'MRU Herbal Shampoo is a herbal hair-care shampoo that gently cleans hair and scalp. It helps reduce dandruff and excess oil, and helps hair look soft, shiny and strong. Results differ from person to person. Half kg pack. Delivery is free all over Pakistan (Cash on Delivery).',
+      benefits: [
+        'Gently cleans hair and scalp',
+        'Helps reduce dandruff and excess oil',
+        'Helps hair look soft, shiny and strong',
+        'Half kg value pack',
+        'Free delivery all over Pakistan'
+      ],
+      ingredients: [
+        'Full ingredient list will be added soon. Please check the label on the bottle.'
+      ],
+      usage: [
+        'Wet your hair well and take a small amount of shampoo.',
+        'Massage gently on scalp and hair, then rinse thoroughly with water.',
+        'Use as often as you normally wash your hair.',
+        'Avoid contact with eyes. If irritation occurs, stop using it.'
+      ],
+      stock: 10,
+      rating: 0,
+      popularity: 85,
+      bestSeller: false,
+      isNew: true,
+      tags: ['shampoo', 'herbal', 'hair', 'dandruff', 'mru'],
+      images: ['images/products/mru-herbal-shampoo-1.jpg'],
+      imageAlt: 'MRU Herbal Shampoo bottles'
     }
   ];
 

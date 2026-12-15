@@ -137,8 +137,10 @@
     var flat = (CFG.shipping && CFG.shipping.flatRate) || 0;
     var freeAbove = (CFG.shipping && CFG.shipping.freeAbove) || Infinity;
     var subtotal = lines.reduce(function (s, l) { return s + l.lineTotal; }, 0);
-    var shipping = subtotal === 0 ? 0 : (subtotal >= freeAbove ? 0 : flat);
-    var remaining = (subtotal > 0 && subtotal < freeAbove) ? freeAbove - subtotal : 0;
+    // Free delivery if EVERY item in the cart is marked freeDelivery (e.g. MRU Herbal Shampoo)
+    var allFree = lines.length > 0 && lines.every(function (l) { return l.product && l.product.freeDelivery === true; });
+    var shipping = subtotal === 0 ? 0 : ((subtotal >= freeAbove || allFree) ? 0 : flat);
+    var remaining = (subtotal > 0 && subtotal < freeAbove && !allFree) ? freeAbove - subtotal : 0;
     return { subtotal: subtotal, shipping: shipping, total: subtotal + shipping, freeShippingRemaining: remaining };
   }
 
